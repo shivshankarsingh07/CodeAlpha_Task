@@ -1,0 +1,24 @@
+BOOK DATA ANALYSIS REPORT
+=========================
+
+Total Books: 1000
+Average Price: £35.07
+Maximum Price: £59.99
+Minimum Price: £10.00
+Average Rating: 2.92
+
+Rating Distribution:
+Rating
+1    226
+2    196
+3    203
+4    179
+5    196
+
+Average Price by Rating:
+Rating
+1    34.561195
+2    34.810918
+3    34.692020
+4    36.093296
+5    35.374490
