@@ -72,7 +72,7 @@ Project_2_Data_Visualization/
 ```
 
 ## Author
-Prasang Anand
+Shivshankar Singh
 
 BTech Computer Science Engineering Student
 
